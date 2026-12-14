@@ -1,0 +1,7 @@
+{
+  "id": "r2.06-bac-a-sable",
+  "label": "R2.06 - Bac à sable",
+  "title": "SQL",
+  "mode": "sql",
+  "dataFile": "data/oracle.sql"
+}
